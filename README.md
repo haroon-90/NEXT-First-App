@@ -1,36 +1,87 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# مکہ الیکٹرک سٹور - Next.js Portfolio Website
 
-## Getting Started
+A professional, handcrafted business portfolio website for "Makkah Electric Store & Repairing Center" built with Next.js, Tailwind CSS, MongoDB, and UploadThing.
 
-First, run the development server:
+## ✨ Features
+
+- **Modern Design System**: Premium visual theme with custom Tailwind CSS configuration
+- **Urdu Support**: Full RTL support with Jameel Noori Nastaliq font
+- **Responsive Layout**: Mobile-first design that works on all devices
+- **Portfolio Management**: Static pagination with server-side generation
+- **Admin Panel**: Secure CRUD interface for portfolio management
+- **Image Uploads**: UploadThing integration for secure image management
+- **MongoDB Integration**: Persistent data storage with Mongoose
+- **Static Site Generation**: Optimized performance with Next.js SSG
+- **WhatsApp Integration**: Floating action button for direct messaging
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Node.js 18+
+- MongoDB (local or Atlas)
+
+### Installation
 
 ```bash
+cd "d:\Next JS\NEXT-First-App"
+npm install
+cp .env.example .env.local
+# Edit .env.local with your configuration
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit `http://localhost:3000`
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## 🔑 Key Pages
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `/` - Home with hero section and services preview
+- `/services` - Full services listing
+- `/work/page/1` - Portfolio with pagination
+- `/contact` - Contact form and information
+- `/admin` - Admin login
+- `/admin/dashboard` - Dashboard for portfolio management
 
-## Learn More
+## 🔐 Admin Access
 
-To learn more about Next.js, take a look at the following resources:
+1. Go to `http://localhost:3000/admin`
+2. Enter the password (from `ADMIN_PASSWORD` in `.env.local`)
+3. Manage portfolio items in the dashboard
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📝 Configuration
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Edit `site-config.json` to update:
+- Shop name, owner, phone
+- Services list
+- Marketing text
 
-## Deploy on Vercel
+## 🗄️ Database
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+MongoDB connection string should be in `MONGODB_URI` environment variable.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Works collection includes: title, description, imageUrl, date
+
+## 📸 Images
+
+Image URLs can be pasted directly into the admin dashboard. Configure allowed domains in `next.config.js`.
+
+## 🎨 Design
+
+- Forest Green primary color
+- Crimson Red for CTAs
+- Gold for accents
+- Jameel Noori Nastaliq font for Urdu text
+- RTL layout
+
+## 🚢 Deployment
+
+Deploy to Vercel or any Node.js hosting platform. Set all environment variables in your hosting provider.
+
+## 📚 Learn More
+
+- [Next.js Documentation](https://nextjs.org/docs)
+- [MongoDB Documentation](https://docs.mongodb.com)
+- [Tailwind CSS](https://tailwindcss.com)
+
+---
+
+**Built for Makkah Electric Store & Repairing Center**

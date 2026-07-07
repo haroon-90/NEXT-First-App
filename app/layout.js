@@ -1,32 +1,34 @@
-import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+import './globals.css';
+import Navbar from '@/components/layout/Navbar';
+import Footer from '@/components/layout/Footer';
+import FloatingWhatsApp from '@/components/layout/FloatingWhatsApp';
 
 export const metadata = {
-  title: "First App",
-  description: "I am haroons first app",
+  title: 'مکہ الیکٹرک سٹور | موٹر وائنڈنگ اور الیکٹرک سروسز',
+  description: 'ہمارے ہاں موٹر وائنڈنگ، پنکھے، واشنگ مشین، اور سولر کا کام تسلی بخش کیا جاتا ہے۔',
+  charset: 'UTF-8',
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        <Navbar/>
-        {children}
-        <Footer/>
+    <html lang="ur" dir="rtl">
+      <head>
+        <meta name="theme-color" content="#0B3D2E" />
+        <link rel="icon" href="/favicon.ico" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <style>{`
+          @import url('https://fonts.googleapis.com/css2?family=Jameel+Noori+Nastaliq&display=swap');
+          * {
+            font-family: 'Jameel Noori Nastaliq', serif;
+          }
+        `}</style>
+      </head>
+      <body>
+        <Navbar />
+        <main>{children}</main>
+        <Footer />
+        <FloatingWhatsApp />
       </body>
     </html>
   );
